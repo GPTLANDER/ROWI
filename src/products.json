@@ -1,0 +1,537 @@
+[
+  {
+    "id": "RC-025",
+    "name": "Emerald Durbar",
+    "slug": "emerald-durbar",
+    "description": "A pair of golden peacocks stands beneath a flowering arch. The deep green velvet cover opens to reveal a softly contrasting invitation.",
+    "collections": [
+      "royal",
+      "traditional"
+    ],
+    "categories": [
+      "Heritage",
+      "Folded"
+    ],
+    "price": 95,
+    "available": true,
+    "hidden": false,
+    "colour": "Emerald",
+    "variants": [
+      "Emerald",
+      "Navy",
+      "Burgundy"
+    ],
+    "style": "Heritage",
+    "material": "Velvet",
+    "paper": "300 gsm ivory inserts",
+    "finish": "Gold foil",
+    "format": "Folded",
+    "dimensions": "13 × 18 cm",
+    "minimum": 50,
+    "customisation": "Names, wording and event details can be personalised. Ask about languages and matching inserts.",
+    "featured": true,
+    "newArrival": false,
+    "media": [
+      {
+        "file": "cover.webp",
+        "alt": "Emerald Durbar wedding invitation in emerald with gold foil details"
+      },
+      {
+        "file": "showcase.mp4",
+        "poster": "cover.webp",
+        "alt": "Emerald Durbar stationery film"
+      },
+      {
+        "file": "detail.webp",
+        "alt": "Closer view of the gold foil detail on Emerald Durbar"
+      }
+    ],
+    "thumbnail": "small.webp",
+    "added": "2026-12-14"
+  },
+  {
+    "id": "VC-012",
+    "name": "The Heirloom",
+    "slug": "the-heirloom",
+    "description": "A garden pavilion and delicate botanical sketches frame your names on softly deckled paper. Twine and a wax seal complete the invitation.",
+    "collections": [
+      "vintage"
+    ],
+    "categories": [
+      "Botanical",
+      "Flat"
+    ],
+    "price": 58,
+    "available": true,
+    "hidden": false,
+    "colour": "Ivory",
+    "variants": [
+      "Ivory"
+    ],
+    "style": "Botanical",
+    "material": "Handmade paper",
+    "paper": "320 gsm handmade paper",
+    "finish": "Wax seal",
+    "format": "Flat",
+    "dimensions": "13 × 18 cm",
+    "minimum": 50,
+    "customisation": "Names, wording and event details can be personalised. Ask about languages and matching inserts.",
+    "featured": true,
+    "newArrival": false,
+    "media": [
+      {
+        "file": "cover.webp",
+        "alt": "The Heirloom wedding invitation in ivory with wax seal details"
+      },
+      {
+        "file": "showcase.mp4",
+        "poster": "cover.webp",
+        "alt": "The Heirloom stationery film"
+      },
+      {
+        "file": "detail.webp",
+        "alt": "Closer view of the wax seal detail on The Heirloom"
+      }
+    ],
+    "thumbnail": "small.webp",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "CC-014",
+    "name": "Blush Lotus",
+    "slug": "blush-lotus",
+    "description": "Sweeping type follows the curves of a scalloped arch. Fine lotus stems rise from the lower edge of this blush invitation.",
+    "collections": [
+      "contemporary"
+    ],
+    "categories": [
+      "Minimal",
+      "Arch"
+    ],
+    "price": 42,
+    "available": true,
+    "hidden": false,
+    "colour": "Blush",
+    "variants": [
+      "Blush"
+    ],
+    "style": "Minimal",
+    "material": "Cardstock",
+    "paper": "300 gsm matte",
+    "finish": "Die cut",
+    "format": "Arch",
+    "dimensions": "13 × 18 cm",
+    "minimum": 50,
+    "customisation": "Names, wording and event details can be personalised. Ask about languages and matching inserts.",
+    "featured": true,
+    "newArrival": true,
+    "media": [
+      {
+        "file": "cover.webp",
+        "alt": "Blush Lotus wedding invitation in blush with die cut details"
+      },
+      {
+        "file": "showcase.mp4",
+        "poster": "cover.webp",
+        "alt": "Blush Lotus stationery film"
+      },
+      {
+        "file": "detail.webp",
+        "alt": "Closer view of the die cut detail on Blush Lotus"
+      }
+    ],
+    "thumbnail": "small.webp",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "TC-009",
+    "name": "Shree Ganesh",
+    "slug": "shree-ganesh",
+    "description": "A golden Ganesha sits beneath a canopy of bells, framed by elephants and lotus flowers on a vivid vermilion ground.",
+    "collections": [
+      "traditional",
+      "royal"
+    ],
+    "categories": [
+      "Ceremonial",
+      "Folded"
+    ],
+    "price": 65,
+    "available": true,
+    "hidden": false,
+    "colour": "Red",
+    "variants": [
+      "Red"
+    ],
+    "style": "Ceremonial",
+    "material": "Cardstock",
+    "paper": "300 gsm matte",
+    "finish": "Gold foil",
+    "format": "Folded",
+    "dimensions": "13 × 18 cm",
+    "minimum": 50,
+    "customisation": "Names, wording and event details can be personalised. Ask about languages and matching inserts.",
+    "featured": false,
+    "newArrival": false,
+    "media": [
+      {
+        "file": "cover.webp",
+        "alt": "Shree Ganesh wedding invitation in red with gold foil details"
+      },
+      {
+        "file": "detail.webp",
+        "alt": "Closer view of the gold foil detail on Shree Ganesh"
+      }
+    ],
+    "thumbnail": "small.webp",
+    "added": "2026-12-11"
+  },
+  {
+    "id": "EE-008",
+    "name": "Sage Garden",
+    "slug": "sage-garden",
+    "description": "Watercolour leaves and white blossoms soften the corners of this simple ivory invitation. A matching sage envelope picks up the colours of the foliage.",
+    "collections": [
+      "everyday",
+      "contemporary"
+    ],
+    "categories": [
+      "Botanical",
+      "Flat"
+    ],
+    "price": 18,
+    "available": true,
+    "hidden": false,
+    "colour": "Sage",
+    "variants": [
+      "Sage"
+    ],
+    "style": "Botanical",
+    "material": "Cardstock",
+    "paper": "300 gsm matte",
+    "finish": "Digital print",
+    "format": "Flat",
+    "dimensions": "13 × 18 cm",
+    "minimum": 100,
+    "customisation": "Names, wording and event details can be personalised. Ask about languages and matching inserts.",
+    "featured": false,
+    "newArrival": true,
+    "media": [
+      {
+        "file": "cover.webp",
+        "alt": "Sage Garden wedding invitation in sage with digital print details"
+      },
+      {
+        "file": "detail.webp",
+        "alt": "Closer view of the digital print detail on Sage Garden"
+      }
+    ],
+    "thumbnail": "small.webp",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "RC-032",
+    "name": "Midnight Palace",
+    "slug": "midnight-palace",
+    "description": "A silver moon shines over a palace courtyard on this midnight blue invitation box. A braided tassel adds a final touch of texture.",
+    "collections": [
+      "royal"
+    ],
+    "categories": [
+      "Heritage",
+      "Boxed"
+    ],
+    "price": null,
+    "available": true,
+    "hidden": false,
+    "colour": "Navy",
+    "variants": [
+      "Navy"
+    ],
+    "style": "Heritage",
+    "material": "Velvet",
+    "paper": "300 gsm ivory inserts",
+    "finish": "Silver foil",
+    "format": "Boxed",
+    "dimensions": "18 × 24 cm",
+    "minimum": 50,
+    "customisation": "Names, wording and event details can be personalised. Ask about languages and matching inserts.",
+    "featured": true,
+    "newArrival": true,
+    "media": [
+      {
+        "file": "cover.webp",
+        "alt": "Midnight Palace wedding invitation in navy with silver foil details"
+      },
+      {
+        "file": "detail.webp",
+        "alt": "Closer view of the silver foil detail on Midnight Palace"
+      }
+    ],
+    "thumbnail": "small.webp",
+    "added": "2026-12-17"
+  },
+  {
+    "id": "RC-021",
+    "name": "Royal Peacock",
+    "slug": "royal-peacock",
+    "description": "Twin peacocks and an intricate gold arch frame your initials on a rich burgundy cover. Pair the invitation with a warm ivory envelope and a monogram seal.",
+    "collections": [
+      "royal",
+      "traditional"
+    ],
+    "categories": [
+      "Heritage",
+      "Folded"
+    ],
+    "price": 120,
+    "available": true,
+    "hidden": false,
+    "colour": "Burgundy",
+    "variants": [
+      "Burgundy",
+      "Emerald"
+    ],
+    "style": "Heritage",
+    "material": "Textured paper",
+    "paper": "320 gsm textured paper",
+    "finish": "Gold foil",
+    "format": "Folded",
+    "dimensions": "13 × 18 cm",
+    "minimum": 50,
+    "customisation": "Names, wording and event details can be personalised. Ask about languages and matching inserts.",
+    "featured": true,
+    "newArrival": false,
+    "media": [
+      {
+        "file": "cover.webp",
+        "alt": "Royal Peacock wedding invitation in burgundy with gold foil details"
+      },
+      {
+        "file": "showcase.mp4",
+        "poster": "cover.webp",
+        "alt": "Royal Peacock stationery film"
+      },
+      {
+        "file": "detail.webp",
+        "alt": "Closer view of the gold foil detail on Royal Peacock"
+      }
+    ],
+    "thumbnail": "small.webp",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "VC-017",
+    "name": "Udaipur Blue",
+    "slug": "udaipur-blue",
+    "description": "A painted lakeside palace and clusters of white flowers frame this sky blue invitation, inspired by the shores of Udaipur.",
+    "collections": [
+      "vintage",
+      "contemporary"
+    ],
+    "categories": [
+      "Scenic",
+      "Flat"
+    ],
+    "price": 38,
+    "available": true,
+    "hidden": false,
+    "colour": "Blue",
+    "variants": [
+      "Blue"
+    ],
+    "style": "Scenic",
+    "material": "Textured paper",
+    "paper": "320 gsm textured paper",
+    "finish": "Digital print",
+    "format": "Flat",
+    "dimensions": "13 × 18 cm",
+    "minimum": 100,
+    "customisation": "Names, wording and event details can be personalised. Ask about languages and matching inserts.",
+    "featured": false,
+    "newArrival": true,
+    "media": [
+      {
+        "file": "cover.webp",
+        "alt": "Udaipur Blue wedding invitation in blue with digital print details"
+      },
+      {
+        "file": "detail.webp",
+        "alt": "Closer view of the digital print detail on Udaipur Blue"
+      }
+    ],
+    "thumbnail": "small.webp",
+    "added": "2026-12-15"
+  },
+  {
+    "id": "TC-016",
+    "name": "Marigold Mandap",
+    "slug": "marigold-mandap",
+    "description": "An intricate temple entrance, hanging bells and two elephants bring the colours of a marigold garland to this festive invitation.",
+    "collections": [
+      "traditional",
+      "everyday"
+    ],
+    "categories": [
+      "Ceremonial",
+      "Folded"
+    ],
+    "price": 28,
+    "available": true,
+    "hidden": false,
+    "colour": "Yellow",
+    "variants": [
+      "Yellow"
+    ],
+    "style": "Ceremonial",
+    "material": "Cardstock",
+    "paper": "300 gsm matte",
+    "finish": "Gold foil",
+    "format": "Folded",
+    "dimensions": "13 × 18 cm",
+    "minimum": 100,
+    "customisation": "Names, wording and event details can be personalised. Ask about languages and matching inserts.",
+    "featured": false,
+    "newArrival": false,
+    "media": [
+      {
+        "file": "cover.webp",
+        "alt": "Marigold Mandap wedding invitation in yellow with gold foil details"
+      },
+      {
+        "file": "detail.webp",
+        "alt": "Closer view of the gold foil detail on Marigold Mandap"
+      }
+    ],
+    "thumbnail": "small.webp",
+    "added": "2026-12-06"
+  },
+  {
+    "id": "VC-023",
+    "name": "Lilac Cameo",
+    "slug": "lilac-cameo",
+    "description": "Sculpted violet flourishes and shell motifs wrap around the names on a lilac ground. A fine gilt line follows the edge of the cover.",
+    "collections": [
+      "vintage"
+    ],
+    "categories": [
+      "Botanical",
+      "Folded"
+    ],
+    "price": 72,
+    "available": false,
+    "hidden": false,
+    "colour": "Lilac",
+    "variants": [
+      "Lilac"
+    ],
+    "style": "Botanical",
+    "material": "Textured paper",
+    "paper": "320 gsm textured paper",
+    "finish": "Embossed",
+    "format": "Folded",
+    "dimensions": "13 × 18 cm",
+    "minimum": 50,
+    "customisation": "Names, wording and event details can be personalised. Ask about languages and matching inserts.",
+    "featured": false,
+    "newArrival": false,
+    "media": [
+      {
+        "file": "cover.webp",
+        "alt": "Lilac Cameo wedding invitation in lilac with embossed details"
+      },
+      {
+        "file": "detail.webp",
+        "alt": "Closer view of the embossed detail on Lilac Cameo"
+      }
+    ],
+    "thumbnail": "small.webp",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "EE-010",
+    "name": "Desert Glow",
+    "slug": "desert-glow",
+    "description": "Soft terracotta curves sweep across a sand-coloured card. Open space and clean lettering keep the names at the centre.",
+    "collections": [
+      "everyday",
+      "contemporary"
+    ],
+    "categories": [
+      "Minimal",
+      "Flat"
+    ],
+    "price": 22,
+    "available": true,
+    "hidden": false,
+    "colour": "Terracotta",
+    "variants": [
+      "Terracotta"
+    ],
+    "style": "Minimal",
+    "material": "Cardstock",
+    "paper": "300 gsm matte",
+    "finish": "Digital print",
+    "format": "Flat",
+    "dimensions": "13 × 18 cm",
+    "minimum": 100,
+    "customisation": "Names, wording and event details can be personalised. Ask about languages and matching inserts.",
+    "featured": false,
+    "newArrival": false,
+    "media": [
+      {
+        "file": "cover.webp",
+        "alt": "Desert Glow wedding invitation in terracotta with digital print details"
+      },
+      {
+        "file": "detail.webp",
+        "alt": "Closer view of the digital print detail on Desert Glow"
+      }
+    ],
+    "thumbnail": "small.webp",
+    "added": "2026-12-04"
+  },
+  {
+    "id": "CC-018",
+    "name": "Pearl Blossom",
+    "slug": "pearl-blossom",
+    "description": "White blossoms in relief surround a small gold monogram. The shadows of the raised petals shift as the invitation catches the light.",
+    "collections": [
+      "contemporary",
+      "royal"
+    ],
+    "categories": [
+      "Botanical",
+      "Boxed"
+    ],
+    "price": 155,
+    "available": true,
+    "hidden": false,
+    "colour": "Ivory",
+    "variants": [
+      "Ivory"
+    ],
+    "style": "Botanical",
+    "material": "Cotton paper",
+    "paper": "320 gsm cotton paper",
+    "finish": "Embossed",
+    "format": "Boxed",
+    "dimensions": "18 × 24 cm",
+    "minimum": 50,
+    "customisation": "Names, wording and event details can be personalised. Ask about languages and matching inserts.",
+    "featured": true,
+    "newArrival": false,
+    "media": [
+      {
+        "file": "cover.webp",
+        "alt": "Pearl Blossom wedding invitation in ivory with embossed details"
+      },
+      {
+        "file": "detail.webp",
+        "alt": "Closer view of the embossed detail on Pearl Blossom"
+      }
+    ],
+    "thumbnail": "small.webp",
+    "added": "2026-12-03"
+  }
+]
